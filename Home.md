@@ -63,10 +63,113 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. SPECIFIČNI FUNKCIONALNI ZAHTJEVI
 
-identifikator | FZ-1
-- 
-Zahtjev | Sustav če omogučiti prijavu u sustav
-Obrazloženje | 
+Identifikator| FZ-1
+-|-
+Zahtjev|Sustav če omogučiti prjavu u sustav
+Obrazloženje|URN omogučuje korisnicima da se prijave u sustav
+Način provjere|Upis ispravnih korisničkih podataka treba rezultirati uspješnom autentifikacijom i omogučiti korisniku daljni rad u sustavu
+Prioritet[1-3]|1
+Izvor|naručitelj
 
+Identifikator| FZ-2
+-|-
+Zahtjev|Sustav če omogučiti voditeljima upravaljanje zaposlenicima
+Obrazloženje|URN omogučuje voditeljima da dodaje i briše zaposlenike ovisno o statusu zaposlenja u firmi. također voditelj dodjeljuje radne naloge zaposlenicima.
+Način provjere|Dodavanje i brisanje zaposlenika rezultira promjenom u sustavu.
+Prioritet[1-3]|1
+Izvor|naručitelj
+
+Identifikator| FZ-3
+-|-
+Zahtjev|Sustav če omogučiti voditelju unos podataka 
+Obrazloženje|URN omogučuje voditeljima da unose podatke kao što su dijelovi veš mašina, službena vozila i serviseri.
+Način provjere|Upis podataka rezultira promjenom u sustavu.
+Prioritet[1-3]|1
+Izvor|naručitelj
+
+Identifikator| FZ-4
+-|-
+Zahtjev|Sustav če omogučiti izradu radnih naloga
+Obrazloženje|URN omogučuje voditelju da izrađuje radne naloge koristeči se podatcima u sustavu
+Način provjere|izrada randog naloga radi.
+Prioritet[1-3]|1
+Izvor|naručitelj
+
+Identifikator| FZ-5
+-|-
+Zahtjev|Sustav če omogučiti serviseru pregled dodijeljenih radnih naloga
+Obrazloženje|URN omogučuje serviserima da vide radne naloga koji su im dodjeljeni u sustavu.
+Način provjere|Serviseri če vidjeti sve dodjeljene radne naloge.
+Prioritet[1-3]|1
+Izvor|naručitelj
+
+Identifikator| FZ-6
+-|-
+Zahtjev|Sustav će omogučiti filtriranje naloga 
+Obrazloženje|URN omogučuje serviserima da filtriraju dodjeljene radne naloge po statusu
+Način provjere|Serviser nakon filtriranja vidi posložene radne naloge po statusu.
+Prioritet[1-3]|2
+Izvor|naručitelj
+
+Identifikator| FZ-7
+-|-
+Zahtjev|Sustav če omogučiti promjenu statusa radnog naloga
+Obrazloženje|URN omogučuje pračenje napretka radnog naloga i tako se ažurira status
+Način provjere|Status radnog naloga se ažurira
+Prioritet[1-3]|1
+Izvor|naručitelj
+
+Identifikator| FZ-8
+-|-
+Zahtjev|Sustav će obavijestiti voditelja o završenom nalogu
+Obrazloženje|URN če obvijestiti voditelja o radnim nalozima koji imaju status "završen" kako bi mogao započeti fakturiranje
+Način provjere|Po završetku radnog naloga se obaviješta voditelja o statusu
+Prioritet[1-3]|2
+Izvor|naručitelj
+
+Identifikator| FZ-9
+-|-
+Zahtjev|Sustav če omogučiti prikaz naloga spremnih za fakturiranje
+Obrazloženje|URN će na jednom mjestu prikazati sve naloge koji su spremni za fakturiranje 
+Način provjere|voditelj vidi sve  naloge spremne za fakturiranje na jednom mjestu.
+Prioritet[1-3]|1
+Izvor|naručitelj
+
+Identifikator| FZ-10
+-|-
+Zahtjev|Sustav če omogučiti pokretanje fakturiranja
+Obrazloženje|URN će omogučiti voditeljima da mogu pokrenuti fakturiranje za sve spremne radne naloge ili samo neke.
+Način provjere|Faktura se generira
+Prioritet[1-3]|1
+Izvor|naručitelj
+
+Identifikator| FZ-11
+-|-
+Zahtjev|Sustav če omogučiti prikaz statistike (broj naloga, prihodi)
+Obrazloženje|URN prikazuje statistiku o poslovanju
+Način provjere|podatci su dobro izračunati i prkazani
+Prioritet[1-3]|3
+Izvor|naručitelj
+
+### 3.1.Dinamika realizacije zahtjeva
+
+U inicjalnoj verziji softvera biti će realizirani samo zahtjevi sa največim prioritetom. To uključuje:
+- FZ-1 - Sustav če omogučiti prjavu u sustav
+- FZ-2 - Sustav če omogučiti voditeljima upravaljanje zaposlenicima
+- FZ-3 - Sustav če omogučiti voditelju unos podataka
+- FZ-4 - Sustav če omogučiti izradu radnih naloga
+- FZ-5 - Sustav če omogučiti serviseru pregled dodijeljenih radnih naloga
+- FZ-6 - Sustav će omogučiti filtriranje naloga 
+- FZ-7 - Sustav če omogučiti promjenu statusa radnog naloga
+- FZ-8 - Sustav će obavijestiti voditelja o završenom nalogu
+- FZ-9 - Sustav če omogučiti prikaz naloga spremnih za fakturiranje
+
+U narednim verzijama planirana je ralizacija ostalih zahtjeva: 
+- FZ-6 - 
+- FZ-7 - 
+- FZ-8 - 
+- FZ-9 - 
+- FZ-10 - 
+- FZ-11 - 
 
 
