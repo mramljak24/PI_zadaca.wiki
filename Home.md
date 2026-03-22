@@ -163,13 +163,30 @@ U inicjalnoj verziji softvera biti će realizirani samo zahtjevi sa največim pr
 - FZ-7 - Sustav če omogučiti promjenu statusa radnog naloga
 - FZ-8 - Sustav će obavijestiti voditelja o završenom nalogu
 - FZ-9 - Sustav če omogučiti prikaz naloga spremnih za fakturiranje
+- FZ-10 - Sustav če omogučiti pokretanje fakturiranja
 
 U narednim verzijama planirana je ralizacija ostalih zahtjeva: 
-- FZ-6 - 
-- FZ-7 - 
-- FZ-8 - 
-- FZ-9 - 
-- FZ-10 - 
-- FZ-11 - 
+
+- FZ-11 - Sustav če omogučiti prikaz statistike (broj naloga, prihodi)
+
+## 4. NEFUNKCIONALNI ZAHTJEVI
+
+###4.1.Izgled softvera
+NFZ-1 - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja.
+NFZ-2 - Sustav će pratiti formalan/korporativni stil grafičkog sučelja.
+
+###4.2.Performanse softvera
+NFZ-3 - Sustav će biti dostupan 24 sata na dan 365 dana u godini.
+NFZ-4 - Sustav će osigurati mogućnost simultanog korištenja minimalno 5 korisnika.
+
+###4.3.Izvođenje softvera i okruženje
+NFZ-5 - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
+
+###4.5.Sigurnost i privatnost
+NFZ-6 - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
+
+###4.6.Ostalo
+
+
 
 
