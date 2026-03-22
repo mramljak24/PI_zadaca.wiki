@@ -188,5 +188,9 @@ NFZ-6 - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim
 ### 4.6.Ostalo
 
 
+<img width="1409" height="740" alt="image" src="https://github.com/user-attachments/assets/ee0b0b93-18f2-4176-8951-68ad58eca30a" />
+
+
+
 
 
