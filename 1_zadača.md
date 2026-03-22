@@ -171,21 +171,21 @@ U narednim verzijama planirana je ralizacija ostalih zahtjeva:
 
 ## 4. NEFUNKCIONALNI ZAHTJEVI
 
-###4.1.Izgled softvera
+### 4.1.Izgled softvera
 NFZ-1 - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja.
 NFZ-2 - Sustav će pratiti formalan/korporativni stil grafičkog sučelja.
 
-###4.2.Performanse softvera
+### 4.2.Performanse softvera
 NFZ-3 - Sustav će biti dostupan 24 sata na dan 365 dana u godini.
 NFZ-4 - Sustav će osigurati mogućnost simultanog korištenja minimalno 5 korisnika.
 
-###4.3.Izvođenje softvera i okruženje
+### 4.3.Izvođenje softvera i okruženje
 NFZ-5 - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
 
-###4.5.Sigurnost i privatnost
+### 4.5.Sigurnost i privatnost
 NFZ-6 - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
 
-###4.6.Ostalo
+### 4.6.Ostalo
 
 
 
